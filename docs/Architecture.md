@@ -11,7 +11,7 @@ graph TD
     C -->|Запись JSON| D[(gradient_config.json)]
     C -->|exec| E[batch_gradient.py]
     D --> E
-    E -->|JSON Отчет| F(STATE C: Отчет Билли Бина)
+    E -->|JSON Отчет| F(STATE C: Отчет агента)
     F -->|Plain Text| A
     
     style B fill:#1e1e1e,stroke:#22c55e,stroke-width:2px,color:#fff
